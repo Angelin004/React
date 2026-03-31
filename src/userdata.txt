@@ -1,0 +1,11 @@
+users.map/user => user.id
+
+#shortcut
+users.map((user) =>{
+    return(
+        <tr>
+            <td></td>
+        </tr>
+        
+    )
+})
